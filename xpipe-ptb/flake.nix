@@ -23,7 +23,7 @@
     in
     {
       packages = forAllSystems ({ system, pkgs, ... }:
-          pkgs.callPackage ./25.0-10/default.nix { }
+          pkgs.callPackage ./25.0-11/default.nix { }
       );
 
       defaultPackage = forAllSystems ({ system, ... }:
