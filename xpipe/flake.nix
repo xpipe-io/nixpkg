@@ -22,12 +22,9 @@
       });
     in
     {
-      packages = forAllSystems ({ system, pkgs, ... }:
-          pkgs.callPackage ./24.15/default.nix { }
-      );
-
-      defaultPackage = forAllSystems ({ system, ... }:
-          self.packages.${system}
-      );
+      packages = forAllSystems ({ system, pkgs, ... }: rec {
+          xpipe = pkgs.callPackage ./25.0/default.nix { };
+          default = xpipe;
+      });
     };
 }
