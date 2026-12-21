@@ -23,7 +23,7 @@
     in
     {
       packages = forAllSystems ({ system, pkgs, ... }: rec {
-          xpipe-ptb = pkgs.callPackage ./25.4-2/default.nix { };
+          xpipe-ptb = pkgs.callPackage ./25.5-1/default.nix { };
           default = xpipe-ptb;
       });
     };
